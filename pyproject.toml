@@ -1,0 +1,14 @@
+[project]
+name = "pdf-grep-text"
+version = "0.1.0"
+description = "Grep-like text search for PDF files"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+	"pdfminer.six>=20221105",
+	"reportlab>=3.6.13",
+	"pytest>=7.0.0"
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
